@@ -226,6 +226,13 @@
   flex-shrink: 0;
 }
 
+.logo__img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .logo__text {
   font-family: var(--font-display);
   font-weight: 800;
