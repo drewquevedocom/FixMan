@@ -227,12 +227,15 @@
 }
 
 .logo__img {
-  height: 50px;
+  height: 56px;
   width: auto;
   object-fit: contain;
   flex-shrink: 0;
   image-rendering: -webkit-optimize-contrast;
   image-rendering: crisp-edges;
+  background: rgba(255,255,255,0.95);
+  border-radius: 8px;
+  padding: 4px 10px;
 }
 
 .logo__text {
