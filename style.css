@@ -231,6 +231,8 @@
   width: auto;
   object-fit: contain;
   flex-shrink: 0;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
 }
 
 .logo__text {
